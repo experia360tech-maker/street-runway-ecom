@@ -1,0 +1,363 @@
+[
+    {
+        "id": "p1",
+        "name": "Linen Wrap Midi Dress",
+        "brand": "Maison Kaya",
+        "parent": "Women",
+        "category": "Dresses",
+        "images": [
+            "linenDress",
+            "satinCami",
+            "blackBlazer"
+        ],
+        "description": "A softly structured wrap dress in pure European linen with flutter sleeves and a self-tie waist. Breathable, relaxed and endlessly wearable from brunch to sundown. Sizes: XS, S, M, L, XL. Colours: Beige, Ivory, Terracotta.",
+        "price": 2499,
+        "originalPrice": 3999,
+        "stock": 64
+    },
+    {
+        "id": "p2",
+        "name": "Oversized Tailored Blazer",
+        "brand": "Noir Atelier",
+        "parent": "Women",
+        "category": "Blazers",
+        "images": [
+            "blackBlazer",
+            "satinCami",
+            "linenDress"
+        ],
+        "description": "A boxy single-breasted blazer with sharp padded shoulders and a fluid drape. Wear it buttoned over a camisole or open with denim. Sizes: XS, S, M, L, XL. Colours: Black, Charcoal, Beige.",
+        "price": 4299,
+        "originalPrice": 5999,
+        "stock": 32
+    },
+    {
+        "id": "p3",
+        "name": "Chikankari Kurta Set with Dupatta",
+        "brand": "Saffron Thread",
+        "parent": "Women",
+        "category": "Ethnic Wear",
+        "images": [
+            "ivoryKurta",
+            "linenDress",
+            "satinCami"
+        ],
+        "description": "Hand-embroidered Lucknowi chikankari on soft cotton-chanderi, paired with straight trousers and an organza dupatta finished with zari borders. Sizes: XS, S, M, L, XL. Colours: Ivory, Rose, Sage.",
+        "price": 3899,
+        "originalPrice": 6499,
+        "stock": 48
+    },
+    {
+        "id": "p4",
+        "name": "Silk Satin Camisole",
+        "brand": "Maison Kaya",
+        "parent": "Women",
+        "category": "Tops",
+        "images": [
+            "satinCami",
+            "linenDress",
+            "blackBlazer"
+        ],
+        "description": "A bias-cut camisole in liquid satin with adjustable spaghetti straps and a cowl-inspired V neckline. Layer under tailoring or wear solo. Sizes: XS, S, M, L, XL. Colours: Champagne, Black, Rose.",
+        "price": 1599,
+        "originalPrice": 2299,
+        "stock": 90
+    },
+    {
+        "id": "p5",
+        "name": "Wide-Leg Pleated Trousers",
+        "brand": "Noir Atelier",
+        "parent": "Women",
+        "category": "Trousers",
+        "images": [
+            "blackBlazer",
+            "satinCami"
+        ],
+        "description": "High-rise, floor-grazing trousers with double front pleats and pressed creases for a long, lean line. Sizes: XS, S, M, L, XL. Colours: Black, Ivory.",
+        "price": 2799,
+        "originalPrice": 3499,
+        "stock": 41
+    },
+    {
+        "id": "p6",
+        "name": "Linen Co-ord Shirt & Shorts",
+        "brand": "Maison Kaya",
+        "parent": "Women",
+        "category": "Tops",
+        "images": [
+            "linenDress",
+            "satinCami"
+        ],
+        "description": "An easy two-piece in washed linen — a boxy resort shirt and elasticated shorts made for slow summer days. Sizes: XS, S, M, L, XL. Colours: Beige, White.",
+        "price": 2199,
+        "originalPrice": 3299,
+        "stock": 22
+    },
+    {
+        "id": "p7",
+        "name": "Zari Border Anarkali Kurta",
+        "brand": "Saffron Thread",
+        "parent": "Women",
+        "category": "Ethnic Wear",
+        "images": [
+            "ivoryKurta",
+            "satinCami"
+        ],
+        "description": "A flared anarkali with delicate gota and zari borders, crafted for festive evenings and intimate celebrations. Sizes: XS, S, M, L, XL. Colours: Ivory, Terracotta.",
+        "price": 4599,
+        "originalPrice": 6999,
+        "stock": 18
+    },
+    {
+        "id": "p8",
+        "name": "Relaxed Pure Linen Shirt",
+        "brand": "Urban Loom",
+        "parent": "Men",
+        "category": "Shirts",
+        "images": [
+            "menLinenShirt",
+            "menTrousers",
+            "menBomber"
+        ],
+        "description": "A relaxed-fit shirt in garment-washed linen with a soft spread collar and mother-of-pearl buttons. Gets better with every wash. Sizes: S, M, L, XL, XXL. Colours: White, Beige, Sage.",
+        "price": 1899,
+        "originalPrice": 2799,
+        "stock": 120
+    },
+    {
+        "id": "p9",
+        "name": "Nylon Flight Bomber Jacket",
+        "brand": "Noir Atelier",
+        "parent": "Men",
+        "category": "Jackets",
+        "images": [
+            "menBomber",
+            "menGraphicTee",
+            "menLinenShirt"
+        ],
+        "description": "A classic MA-1 silhouette in water-resistant nylon with ribbed trims, a utility sleeve pocket and a lightly padded body. Sizes: S, M, L, XL, XXL. Colours: Olive, Black, Navy.",
+        "price": 3999,
+        "originalPrice": 5499,
+        "stock": 36
+    },
+    {
+        "id": "p10",
+        "name": "Oversized Washed Graphic Tee",
+        "brand": "Kickstreet",
+        "parent": "Men",
+        "category": "T-Shirts",
+        "images": [
+            "menGraphicTee",
+            "menBomber"
+        ],
+        "description": "Heavyweight 240 GSM cotton with an acid-washed finish, dropped shoulders and an abstract brushstroke print. Sizes: S, M, L, XL, XXL. Colours: Black, Charcoal, White.",
+        "price": 999,
+        "originalPrice": 1499,
+        "stock": 200
+    },
+    {
+        "id": "p11",
+        "name": "Pleated Wide Wool-Blend Trousers",
+        "brand": "Urban Loom",
+        "parent": "Men",
+        "category": "Trousers",
+        "images": [
+            "menTrousers",
+            "menLinenShirt"
+        ],
+        "description": "Double-pleated trousers with a high rise and generous leg in a soft, drapey wool blend. A modern take on vintage tailoring. Sizes: S, M, L, XL, XXL. Colours: Charcoal, Black, Beige.",
+        "price": 2999,
+        "originalPrice": 3999,
+        "stock": 52
+    },
+    {
+        "id": "p12",
+        "name": "Cargo Utility Pants",
+        "brand": "Kickstreet",
+        "parent": "Men",
+        "category": "Trousers",
+        "images": [
+            "menGraphicTee",
+            "menTrousers"
+        ],
+        "description": "Garment-dyed cotton twill cargos with bellowed pockets and a relaxed straight leg. Sizes: S, M, L, XL, XXL. Colours: Charcoal, Olive.",
+        "price": 1799,
+        "originalPrice": 2599,
+        "stock": 75
+    },
+    {
+        "id": "p13",
+        "name": "Knit Polo Shirt",
+        "brand": "Urban Loom",
+        "parent": "Men",
+        "category": "Shirts",
+        "images": [
+            "menTrousers",
+            "menLinenShirt"
+        ],
+        "description": "A fine-gauge knit polo with a clean open collar and ribbed cuffs. Smart enough for dinner, easy enough for weekends. Sizes: S, M, L, XL, XXL. Colours: Black, Ivory.",
+        "price": 1499,
+        "originalPrice": 1999,
+        "stock": 44
+    },
+    {
+        "id": "p14",
+        "name": "Organic Cotton Camp Co-ord",
+        "brand": "Little Lark",
+        "parent": "Kids",
+        "category": "Co-ord Sets",
+        "images": [
+            "kidsCoord",
+            "kidsDress"
+        ],
+        "description": "A breezy camp-collar shirt and pull-on shorts in GOTS-certified organic cotton slub. Soft on skin, tough on play. Sizes: 2-3Y, 4-5Y, 6-7Y, 8-9Y. Colours: Sage, Beige.",
+        "price": 1299,
+        "originalPrice": 1799,
+        "stock": 60
+    },
+    {
+        "id": "p15",
+        "name": "Tiered Puff-Sleeve Dress",
+        "brand": "Little Lark",
+        "parent": "Kids",
+        "category": "Dresses",
+        "images": [
+            "kidsDress",
+            "kidsCoord"
+        ],
+        "description": "A twirl-ready tiered dress with puff sleeves and a square neckline in organic cotton linen. Sizes: 2-3Y, 4-5Y, 6-7Y, 8-9Y. Colours: Rose, Ivory.",
+        "price": 1199,
+        "originalPrice": 1699,
+        "stock": 38
+    },
+    {
+        "id": "p16",
+        "name": "Mini Linen Party Shirt",
+        "brand": "Little Lark",
+        "parent": "Kids",
+        "category": "Co-ord Sets",
+        "images": [
+            "kidsCoord"
+        ],
+        "description": "A mini version of our best-selling linen shirt, made for weddings, birthdays and everything in between. Sizes: 2-3Y, 4-5Y, 6-7Y, 8-9Y. Colours: White, Sage.",
+        "price": 899,
+        "originalPrice": 1199,
+        "stock": 30
+    },
+    {
+        "id": "p21",
+        "name": "Structured Leather Tote",
+        "brand": "Aurum & Co",
+        "parent": "Accessories",
+        "category": "Bags",
+        "images": [
+            "leatherTote",
+            "sunglasses"
+        ],
+        "description": "A roomy, structured tote in full-grain vegetable-tanned leather with a laptop sleeve and magnetic closure. Sizes: One Size. Colours: Tan, Black, Ivory.",
+        "price": 5499,
+        "originalPrice": 7999,
+        "stock": 40
+    },
+    {
+        "id": "p22",
+        "name": "Acetate Cat-Eye Sunglasses",
+        "brand": "Aurum & Co",
+        "parent": "Accessories",
+        "category": "Sunglasses",
+        "images": [
+            "sunglasses",
+            "leatherTote"
+        ],
+        "description": "Hand-polished acetate frames with polarised, UV400 lenses and a subtly lifted cat-eye shape. Sizes: One Size. Colours: Black, Tan.",
+        "price": 1899,
+        "originalPrice": 2999,
+        "stock": 66
+    },
+    {
+        "id": "p23",
+        "name": "Minimal Gold-Tone Watch",
+        "brand": "Aurum & Co",
+        "parent": "Accessories",
+        "category": "Watches",
+        "images": [
+            "sunglasses"
+        ],
+        "description": "A slim 36mm case in brushed gold-tone steel on a soft Italian leather strap, powered by Japanese quartz. Sizes: One Size. Colours: Gold, Black.",
+        "price": 4999,
+        "originalPrice": 6999,
+        "stock": 28
+    },
+    {
+        "id": "p24",
+        "name": "Mini Crossbody Bag",
+        "brand": "Aurum & Co",
+        "parent": "Accessories",
+        "category": "Bags",
+        "images": [
+            "leatherTote"
+        ],
+        "description": "A compact crossbody with an adjustable strap and gold hardware — fits your phone, cards and a lipstick. Sizes: One Size. Colours: Black, Terracotta.",
+        "price": 2499,
+        "originalPrice": 3499,
+        "stock": 50
+    },
+    {
+        "id": "p25",
+        "name": "Velvet Matte Lipstick",
+        "brand": "Bloom Beauty",
+        "parent": "Beauty",
+        "category": "Lipstick",
+        "images": [
+            "satinCami",
+            "leatherTote"
+        ],
+        "description": "A creamy, transfer-resistant matte enriched with jojoba and shea for 12-hour comfortable colour. Sizes: 3.5 g. Colours: Red, Terracotta, Rose.",
+        "price": 699,
+        "originalPrice": 999,
+        "stock": 300
+    },
+    {
+        "id": "p26",
+        "name": "Amber Oud Eau de Parfum",
+        "brand": "Bloom Beauty",
+        "parent": "Beauty",
+        "category": "Fragrance",
+        "images": [
+            "leatherTote",
+            "satinCami"
+        ],
+        "description": "Warm amber, smoked oud and a whisper of saffron. Long-lasting, sophisticated and made for evenings. Sizes: 50 ml, 100 ml. Colours: Gold.",
+        "price": 2899,
+        "originalPrice": 3999,
+        "stock": 80
+    },
+    {
+        "id": "p27",
+        "name": "Lip & Cheek Tint Duo",
+        "brand": "Bloom Beauty",
+        "parent": "Beauty",
+        "category": "Lipstick",
+        "images": [
+            "satinCami"
+        ],
+        "description": "A buildable, dewy tint that works on lips and cheeks for a fresh, flushed look in seconds. Sizes: 2 x 5 ml. Colours: Rose, Terracotta.",
+        "price": 899,
+        "originalPrice": 1299,
+        "stock": 120
+    },
+    {
+        "id": "p28",
+        "name": "Neroli Bloom Body Mist",
+        "brand": "Bloom Beauty",
+        "parent": "Beauty",
+        "category": "Fragrance",
+        "images": [
+            "leatherTote"
+        ],
+        "description": "A light, sparkling mist of neroli, white tea and musk — your everyday fresh-air moment. Sizes: 150 ml. Colours: Champagne.",
+        "price": 799,
+        "originalPrice": 1199,
+        "stock": 95
+    }
+]
