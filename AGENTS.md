@@ -204,4 +204,4 @@ This project has domain-specific skills available in `**/skills/**`. You MUST ac
 
 ## Storefront connectivity
 
-Preview 24 INR listings with catalog:street-runway. Only use --apply locally against the verified database with an approved vendor. Match child categories by parent and name. The integrated client should use VITE_API_URL with an HTTPS origin only. See FRONTEND.md for ngrok headers and image loading. Configure CORS_ALLOWED_ORIGINS with origins only and FRONTEND_WEBSITE_URL with the GitHub Pages repository path. Local loopback proxies forward the HTTPS scheme. Keep temporary tunnel hostnames out of tracked files.
+Preview 24 INR listings with catalog:street-runway. Only use --apply locally against the verified database with an approved vendor. Match child categories by parent and name. The integrated client should use VITE_API_URL with an HTTPS origin only. See FRONTEND.md for ngrok headers and image loading. Allow both Vercel and GitHub Pages origins in CORS_ALLOWED_ORIGINS. Use the Vercel storefront for FRONTEND_WEBSITE_URL. Local loopback proxies forward the HTTPS scheme. Keep temporary tunnel hostnames out of tracked files.

@@ -27,10 +27,10 @@ services:
         value: "Street Runway"
 
       - key: CORS_ALLOWED_ORIGINS
-        value: https://prernaingale501-bit.github.io
+        value: https://street-runway-marketplace.vercel.app,https://prernaingale501-bit.github.io
 
       - key: FRONTEND_WEBSITE_URL
-        value: https://prernaingale501-bit.github.io/street-runway-marketplace/
+        value: https://street-runway-marketplace.vercel.app
 
       - key: LOG_CHANNEL
         value: stderr
